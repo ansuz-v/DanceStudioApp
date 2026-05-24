@@ -1,0 +1,58 @@
+.
+├── Application
+│   ├── Interfaces
+│   │   └── INotificationService.cs
+│   ├── Observers
+│   │   └── WaitlistObserver.cs
+│   └── Services
+│       ├── BookingService.cs
+│       └── SubscriptionService.cs
+├── DanceStudioApp.csproj
+├── Domain
+│   ├── Entities
+│   │   ├── Booking.cs
+│   │   ├── Customer.cs
+│   │   └── DanceClass.cs
+│   ├── Enums
+│   │   ├── BookingStatus.cs
+│   │   ├── CancellationPolicyType.cs
+│   │   └── SubscriptionType.cs
+│   ├── Exceptions
+│   │   └── BookingExceptions.cs
+│   ├── Factories
+│   │   ├── CancellationPolicyFactory.cs
+│   │   └── SubscriptionFactory.cs
+│   ├── Interfaces
+│   │   ├── ICancellationPolicy.cs
+│   │   ├── IClassObserver.cs
+│   │   └── ISubscription.cs
+│   ├── Policies
+│   │   ├── FlexibleCancellationPolicy.cs
+│   │   └── StrictCancellationPolicy.cs
+│   └── Subscriptions
+│       ├── ClassPackSubscription.cs
+│       ├── NoSubscription.cs
+│       └── UnlimitedMembership.cs
+├── Infrastructure
+│   ├── Data
+│   │   └── InMemoryDatabase.cs
+│   └── Notifications
+│       └── ConsoleNotificationService.cs
+├── Presentation
+│   ├── Commands
+│   │   ├── AddDanceClassCommand.cs
+│   │   ├── BookClassCommand.cs
+│   │   ├── CancelBookingCommand.cs
+│   │   ├── CommandFactory.cs
+│   │   ├── ICommand.cs
+│   │   ├── ListClassBookingsCommand.cs
+│   │   ├── ListClassesCommand.cs
+│   │   ├── ListCustomersInfoCommand.cs
+│   │   └── RegisterCustomerCommand.cs
+│   ├── Helpers
+│   │   └── MenuHelper.cs
+│   └── SimulationUI.cs
+├── Program.cs
+└── structure.txt
+
+19 directories, 37 files
